@@ -1,2 +1,33 @@
 
 /* Your CSS Code here. */
+body{
+	height:100vh;
+	justify-items:center;
+	align-content:center
+}
+
+.container{
+	display:flex;	
+	height:500px;
+	width:400px;
+	flex-wrap:wrap;
+	box-shadow:10px 15px 5px grey; 
+}
+
+.answer{
+	height: 100px;
+	border-radius:none;
+}
+button{
+	width:100px;
+	border:none;
+	border-bottom:1px solid black;
+}
+input{
+	width:100%;
+}
+
+.equal{
+	background-color:#4361ee;
+	color:white;
+}
